@@ -1,0 +1,530 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000000000000000000001 /* EVCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000001 /* EVCompanionApp.swift */; };
+		B00000000000000000000002 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000002 /* RootTabView.swift */; };
+		B00000000000000000000003 /* VehicleState.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000003 /* VehicleState.swift */; };
+		B00000000000000000000004 /* TripRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000004 /* TripRecord.swift */; };
+		B00000000000000000000005 /* VehiclePersistenceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000005 /* VehiclePersistenceStore.swift */; };
+		B00000000000000000000006 /* VehicleTelemetryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000006 /* VehicleTelemetryService.swift */; };
+		B00000000000000000000007 /* VehicleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000007 /* VehicleStore.swift */; };
+		B00000000000000000000008 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000008 /* Theme.swift */; };
+		B00000000000000000000009 /* BatteryRingGauge.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000009 /* BatteryRingGauge.swift */; };
+		B0000000000000000000000A /* QuickActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000A /* QuickActionButton.swift */; };
+		B0000000000000000000000B /* VehicleIllustrationCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000B /* VehicleIllustrationCard.swift */; };
+		B0000000000000000000000C /* StatusBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000C /* StatusBannerView.swift */; };
+		B0000000000000000000000D /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000D /* DashboardView.swift */; };
+		B0000000000000000000000E /* ChargingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000E /* ChargingView.swift */; };
+		B0000000000000000000000F /* ClimateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0000000000000000000000F /* ClimateView.swift */; };
+		B00000000000000000000010 /* TripsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000010 /* TripsView.swift */; };
+		B00000000000000000000011 /* TripDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000011 /* TripDetailView.swift */; };
+		B00000000000000000000012 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000012 /* Assets.xcassets */; };
+		B00000000000000000000013 /* VehicleStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F00000000000000000000013 /* VehicleStoreTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C00000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = P00000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T00000000000000000000001;
+			remoteInfo = EVCompanion;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F00000000000000000000001 /* EVCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EVCompanionApp.swift; sourceTree = "<group>"; };
+		F00000000000000000000002 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		F00000000000000000000003 /* VehicleState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleState.swift; sourceTree = "<group>"; };
+		F00000000000000000000004 /* TripRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripRecord.swift; sourceTree = "<group>"; };
+		F00000000000000000000005 /* VehiclePersistenceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehiclePersistenceStore.swift; sourceTree = "<group>"; };
+		F00000000000000000000006 /* VehicleTelemetryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleTelemetryService.swift; sourceTree = "<group>"; };
+		F00000000000000000000007 /* VehicleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleStore.swift; sourceTree = "<group>"; };
+		F00000000000000000000008 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		F00000000000000000000009 /* BatteryRingGauge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryRingGauge.swift; sourceTree = "<group>"; };
+		F0000000000000000000000A /* QuickActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickActionButton.swift; sourceTree = "<group>"; };
+		F0000000000000000000000B /* VehicleIllustrationCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleIllustrationCard.swift; sourceTree = "<group>"; };
+		F0000000000000000000000C /* StatusBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBannerView.swift; sourceTree = "<group>"; };
+		F0000000000000000000000D /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		F0000000000000000000000E /* ChargingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChargingView.swift; sourceTree = "<group>"; };
+		F0000000000000000000000F /* ClimateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClimateView.swift; sourceTree = "<group>"; };
+		F00000000000000000000010 /* TripsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripsView.swift; sourceTree = "<group>"; };
+		F00000000000000000000011 /* TripDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TripDetailView.swift; sourceTree = "<group>"; };
+		F00000000000000000000012 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F00000000000000000000013 /* VehicleStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleStoreTests.swift; sourceTree = "<group>"; };
+		F00000000000000000000020 /* EVCompanion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EVCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F00000000000000000000021 /* EVCompanionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EVCompanionTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D00000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D00000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G00000000000000000000002 /* EVCompanion */,
+				G0000000000000000000000E /* EVCompanionTests */,
+				G0000000000000000000000F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G00000000000000000000002 /* EVCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				G00000000000000000000003 /* App */,
+				G00000000000000000000004 /* Models */,
+				G00000000000000000000005 /* Persistence */,
+				G00000000000000000000006 /* Services */,
+				G00000000000000000000007 /* State */,
+				G00000000000000000000008 /* DesignSystem */,
+				G00000000000000000000009 /* Components */,
+				G0000000000000000000000A /* Features */,
+				G00000000000000000000014 /* Resources */,
+			);
+			path = EVCompanion;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000001 /* EVCompanionApp.swift */,
+				F00000000000000000000002 /* RootTabView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000003 /* VehicleState.swift */,
+				F00000000000000000000004 /* TripRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000005 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000005 /* VehiclePersistenceStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000006 /* VehicleTelemetryService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000007 /* State */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000007 /* VehicleStore.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000008 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000008 /* Theme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000009 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000009 /* BatteryRingGauge.swift */,
+				F0000000000000000000000A /* QuickActionButton.swift */,
+				F0000000000000000000000B /* VehicleIllustrationCard.swift */,
+				F0000000000000000000000C /* StatusBannerView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000000A /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				G00000000000000000000010 /* Dashboard */,
+				G00000000000000000000011 /* Charging */,
+				G00000000000000000000012 /* Climate */,
+				G00000000000000000000013 /* Trips */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000000E /* EVCompanionTests */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000013 /* VehicleStoreTests.swift */,
+			);
+			path = EVCompanionTests;
+			sourceTree = "<group>";
+		};
+		G0000000000000000000000F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000020 /* EVCompanion.app */,
+				F00000000000000000000021 /* EVCompanionTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000010 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				F0000000000000000000000D /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000011 /* Charging */ = {
+			isa = PBXGroup;
+			children = (
+				F0000000000000000000000E /* ChargingView.swift */,
+			);
+			path = Charging;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000012 /* Climate */ = {
+			isa = PBXGroup;
+			children = (
+				F0000000000000000000000F /* ClimateView.swift */,
+			);
+			path = Climate;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000013 /* Trips */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000010 /* TripsView.swift */,
+				F00000000000000000000011 /* TripDetailView.swift */,
+			);
+			path = Trips;
+			sourceTree = "<group>";
+		};
+		G00000000000000000000014 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F00000000000000000000012 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T00000000000000000000001 /* EVCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L00000000000000000000002 /* Build configuration list for PBXNativeTarget "EVCompanion" */;
+			buildPhases = (
+				S00000000000000000000001 /* Sources */,
+				D00000000000000000000001 /* Frameworks */,
+				R00000000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = EVCompanion;
+			productName = EVCompanion;
+			productReference = F00000000000000000000020 /* EVCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T00000000000000000000002 /* EVCompanionTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L00000000000000000000003 /* Build configuration list for PBXNativeTarget "EVCompanionTests" */;
+			buildPhases = (
+				S00000000000000000000002 /* Sources */,
+				D00000000000000000000002 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E00000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = EVCompanionTests;
+			productName = EVCompanionTests;
+			productReference = F00000000000000000000021 /* EVCompanionTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		P00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					T00000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					T00000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = T00000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = L00000000000000000000001 /* Build configuration list for PBXProject "EVCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G00000000000000000000001;
+			productRefGroup = G0000000000000000000000F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T00000000000000000000001 /* EVCompanion */,
+				T00000000000000000000002 /* EVCompanionTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R00000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000012 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S00000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000001 /* EVCompanionApp.swift in Sources */,
+				B00000000000000000000002 /* RootTabView.swift in Sources */,
+				B00000000000000000000003 /* VehicleState.swift in Sources */,
+				B00000000000000000000004 /* TripRecord.swift in Sources */,
+				B00000000000000000000005 /* VehiclePersistenceStore.swift in Sources */,
+				B00000000000000000000006 /* VehicleTelemetryService.swift in Sources */,
+				B00000000000000000000007 /* VehicleStore.swift in Sources */,
+				B00000000000000000000008 /* Theme.swift in Sources */,
+				B00000000000000000000009 /* BatteryRingGauge.swift in Sources */,
+				B0000000000000000000000A /* QuickActionButton.swift in Sources */,
+				B0000000000000000000000B /* VehicleIllustrationCard.swift in Sources */,
+				B0000000000000000000000C /* StatusBannerView.swift in Sources */,
+				B0000000000000000000000D /* DashboardView.swift in Sources */,
+				B0000000000000000000000E /* ChargingView.swift in Sources */,
+				B0000000000000000000000F /* ClimateView.swift in Sources */,
+				B00000000000000000000010 /* TripsView.swift in Sources */,
+				B00000000000000000000011 /* TripDetailView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S00000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000013 /* VehicleStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E00000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T00000000000000000000001 /* EVCompanion */;
+			targetProxy = C00000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		K00000000000000000000001 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		K00000000000000000000002 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		K00000000000000000000003 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Enyaq Companion";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.evcompanion.enyaq;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		K00000000000000000000004 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Enyaq Companion";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.evcompanion.enyaq;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		K00000000000000000000005 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.evcompanion.enyaq.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EVCompanion.app/$(BUNDLE_EXECUTABLE_NAME)";
+			};
+			name = Debug;
+		};
+		K00000000000000000000006 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.evcompanion.enyaq.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EVCompanion.app/$(BUNDLE_EXECUTABLE_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		L00000000000000000000001 /* Build configuration list for PBXProject "EVCompanion" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				K00000000000000000000001 /* Debug */,
+				K00000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L00000000000000000000002 /* Build configuration list for PBXNativeTarget "EVCompanion" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				K00000000000000000000003 /* Debug */,
+				K00000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		L00000000000000000000003 /* Build configuration list for PBXNativeTarget "EVCompanionTests" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				K00000000000000000000005 /* Debug */,
+				K00000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = P00000000000000000000001 /* Project object */;
+}
