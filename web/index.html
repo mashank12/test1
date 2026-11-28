@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Enyaq" />
+  <title>Enyaq Companion</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- iPhone 18 Pro hardware mockup shell -->
+  <div class="scene">
+
+    <!-- Desktop ambient glow behind the phone -->
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <div class="iphone18pro" role="main" aria-label="iPhone 18 Pro mockup">
+
+      <!-- Physical buttons (decorative) -->
+      <div class="hw-btn hw-btn--action" aria-hidden="true"></div>
+      <div class="hw-btn hw-btn--vol-up" aria-hidden="true"></div>
+      <div class="hw-btn hw-btn--vol-dn" aria-hidden="true"></div>
+      <div class="hw-btn hw-btn--side" aria-hidden="true"></div>
+
+      <!-- Camera island -->
+      <div class="dynamic-island" aria-hidden="true">
+        <div class="di-camera"></div>
+        <div class="di-faceid"></div>
+      </div>
+
+      <!-- Screen -->
+      <div class="screen">
+
+        <!-- iOS-style status bar -->
+        <div class="status-bar" aria-hidden="true">
+          <span class="sb-time" id="statusBarTime">09:41</span>
+          <div class="sb-right">
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="currentColor"><rect x="0" y="3" width="3" height="9" rx="0.6"/><rect x="4.5" y="2" width="3" height="10" rx="0.6"/><rect x="9" y="0.5" width="3" height="11.5" rx="0.6"/><rect x="13.5" y="0" width="2" height="12" rx="0.6" opacity="0.3"/></svg>
+            <svg width="16" height="12" viewBox="0 0 24 16" fill="currentColor"><path d="M1 5C5.4 1.7 10.4 0 12 0s6.6 1.7 11 5l-2 2.4C17.3 4.5 14.5 3 12 3S6.7 4.5 3 7.4L1 5zm4 4.8c2-1.7 4.3-2.8 7-2.8s5 1.1 7 2.8L17 12c-1.4-1.1-3.1-2-5-2s-3.6.9-5 2l-2-2.2zM8 15a4 4 0 0 1 8 0H8z"/><circle cx="12" cy="14" r="2"/></svg>
+            <div class="sb-battery">
+              <div class="sb-battery-fill" style="width:85%"></div>
+              <div class="sb-battery-tip"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Toast banner (bottom, above tab bar) -->
+        <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+        <!-- Top navigation bar -->
+        <header class="top-nav">
+          <div class="top-nav-left" id="navBackSlot"></div>
+          <h1 class="top-nav-title" id="navTitle">My Enyaq</h1>
+          <div class="top-nav-right" id="navRightSlot"></div>
+        </header>
+
+        <!-- Scrollable content -->
+        <main class="viewport" id="viewport"></main>
+
+        <!-- Spotify-style bottom tab bar -->
+        <nav class="tab-bar" aria-label="Primary Navigation">
+          <button class="tab-item is-active" data-tab="vehicle" type="button">
+            <span class="tab-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 17H3a1 1 0 0 1-1-1v-4.2a2 2 0 0 1 .7-1.5l2.3-2A3 3 0 0 1 7 7.5h8.2a3 3 0 0 1 2.1.9l2.4 2.3a2 2 0 0 1 .6 1.4V16a1 1 0 0 1-1 1h-1.5"/>
+                <circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/>
+              </svg>
+            </span>
+            <span class="tab-label">Vehicle</span>
+          </button>
+          <button class="tab-item" data-tab="charging" type="button">
+            <span class="tab-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2 4 14h7l-1 8 10-12h-7l0-8z"/>
+              </svg>
+            </span>
+            <span class="tab-label">Charging</span>
+          </button>
+          <button class="tab-item" data-tab="climate" type="button">
+            <span class="tab-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+              </svg>
+            </span>
+            <span class="tab-label">Climate</span>
+          </button>
+          <button class="tab-item" data-tab="trips" type="button">
+            <span class="tab-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12h18M3 6h18M3 18h18"/>
+              </svg>
+            </span>
+            <span class="tab-label">Trips</span>
+          </button>
+        </nav>
+
+        <!-- Home indicator bar -->
+        <div class="home-indicator" aria-hidden="true"></div>
+
+      </div><!-- .screen -->
+    </div><!-- .iphone18pro -->
+  </div><!-- .scene -->
+
+  <!-- Reset confirmation modal -->
+  <div class="modal-backdrop" id="resetModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="resetModalTitle">
+      <h2 id="resetModalTitle">Reset Demo Data?</h2>
+      <p>This restores the Škoda Enyaq 85 battery, controls, and trip log to default demo values.</p>
+      <div class="modal-actions">
+        <button type="button" class="modal-btn modal-btn--cancel" id="cancelResetBtn">Cancel</button>
+        <button type="button" class="modal-btn modal-btn--danger" id="confirmResetBtn">Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

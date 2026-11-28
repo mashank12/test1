@@ -1,0 +1,16 @@
+{
+  "name": "Enyaq Companion",
+  "short_name": "Enyaq",
+  "description": "EV Companion App for Škoda Enyaq 85",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0A0E14",
+  "theme_color": "#0A0E14",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
