@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Debug</title>
+  <style>
+    body { background: #121212; color: #fff; font-family: monospace; padding: 20px; margin: 0; }
+    .ok  { color: #1DB954; }
+    .err { color: #E91E63; }
+    .info { color: #29B6F6; }
+    pre { background: #282828; padding: 10px; border-radius: 8px; overflow-x: auto; white-space: pre-wrap; }
+    h2 { color: #B3B3B3; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; }
+  </style>
+</head>
+<body>
+  <h1 style="color:#1DB954;font-size:20px;">🔧 Enyaq Debug Page</h1>
+
+  <h2>Environment</h2>
+  <pre id="env"></pre>
+
+  <h2>localStorage</h2>
+  <pre id="ls"></pre>
+
+  <h2>Asset Check</h2>
+  <pre id="assets"></pre>
+  <img id="testImg" src="assets/enyaq.jpg" style="max-width:200px;border-radius:8px;margin-top:8px;" alt="test">
+
+  <h2>CSS Variables</h2>
+  <pre id="css"></pre>
+
+  <h2>Main App</h2>
+  <div id="appStatus" style="padding:12px;border-radius:8px;background:#282828;"></div>
+  <br>
+  <a href="/" style="color:#1DB954;font-size:14px;">← Back to App</a>
+
+  <script>
+    // Environment
+    document.getElementById('env').innerHTML = [
+      'userAgent: ' + navigator.userAgent,
+      'viewport: ' + window.innerWidth + 'x' + window.innerHeight,
+      'devicePixelRatio: ' + window.devicePixelRatio,
+      'localStorage: ' + (typeof Storage !== 'undefined' ? '✅' : '❌'),
+      'AudioContext: ' + (typeof AudioContext !== 'undefined' || typeof webkitAudioContext !== 'undefined' ? '✅' : '❌'),
+    ].join('\n');
+
+    // localStorage
+    const lsKey = 'enyaq_companion_web_v2';
+    const lsVal = localStorage.getItem(lsKey);
+    document.getElementById('ls').innerHTML =
+      lsVal ? '✅ Key found (' + lsVal.length + ' bytes)' : '⚠️ No saved data (will use defaults)';
+
+    // Image
+    const img = document.getElementById('testImg');
+    img.onload  = () => document.getElementById('assets').innerHTML = '✅ assets/enyaq.jpg loaded OK (' + img.naturalWidth + 'x' + img.naturalHeight + ')';
+    img.onerror = () => document.getElementById('assets').innerHTML = '❌ assets/enyaq.jpg FAILED to load!';
+
+    // CSS vars
+    const style = getComputedStyle(document.documentElement);
+    const vars = ['--sp-black','--sp-bg','--sp-green','--sp-cyan','--phone-w','--phone-h'];
+    document.getElementById('css').innerHTML = vars.map(v =>
+      v + ': ' + (style.getPropertyValue(v).trim() || '❌ NOT SET')
+    ).join('\n');
+
+    // Try loading app.js
+    const appStatus = document.getElementById('appStatus');
+    const script = document.createElement('script');
+    script.src = 'app.js';
+    script.onload = () => {
+      appStatus.innerHTML = '<span style="color:#E91E63">⚠️ app.js loaded but it needs #viewport to exist — open main app at <a href="/" style="color:#1DB954">localhost:4173</a></span>';
+    };
+    script.onerror = () => {
+      appStatus.innerHTML = '<span style="color:#E91E63">❌ app.js FAILED to load!</span>';
+    };
+    // Don't actually load it here as it needs DOM elements
+
+    appStatus.innerHTML = '<span style="color:#1DB954">✅ Check the browser DevTools console (F12) on the <a href="/" style="color:#1DB954">main app page</a> for JS errors.</span>';
+  </script>
+</body>
+</html>
